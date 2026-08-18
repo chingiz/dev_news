@@ -1,3 +1,5 @@
+
+
 <br />
 <p align="center">
   <a href="https://github.com/chingiz/dev_news">
@@ -47,7 +49,7 @@ flutter pub get
 flutter run
 ```
 
-Note: for firebase please follow documentation in order to successfully build application.
+Note: for Firebase and AdMob please follow documentation in order to successfully build application.
 
 
 ## Contributing
@@ -64,4 +66,3 @@ Contributions are what make the open source community such an amazing place to b
 <!-- LICENSE -->
 ## License
 [GNU GPLv3.](LICENSE.md)
-
